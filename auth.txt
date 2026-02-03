@@ -1,0 +1,9 @@
+auth_token_1|ct0_token_1
+auth_token_2|ct0_token_2
+auth_token_3|ct0_token_3
+
+or
+
+auth_token_1:ct0_token_1
+auth_token_2:ct0_token_2
+auth_token_3:ct0_token_3
